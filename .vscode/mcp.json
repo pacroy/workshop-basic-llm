@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "Demo Customer Support": {
+      "type": "stdio",
+      "command": "/Users/pacroy/dev/public/workshop-basic-llm/.venv/bin/python",
+      "args": [
+        "workshop/customer_support/mcp_server.py"
+      ]
+    }
+  }
+}
