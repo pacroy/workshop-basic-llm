@@ -6,6 +6,15 @@
       "args": [
         "workshop/customer_support/mcp_server.py"
       ]
+    },
+    "Customer Support SQLite": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "mcp-server-sqlite",
+        "--db-path",
+        "workshop/customer_support/customer_support.db"
+      ]
     }
   }
 }
